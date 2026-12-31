@@ -175,6 +175,7 @@
 - [pgAdmin](https://www.pgadmin.org/) — A ferramenta gráfica oficial de administração do PostgreSQL.
 - [DBeaver Community](https://dbeaver.io/) — Cliente universal gratuito e open source, com suporte completo a PostgreSQL.
 - [pgcli](https://www.pgcli.com/) — Cliente de terminal para PostgreSQL com autocompletar, realce de sintaxe e histórico inteligente.
+- [KlinSQL](https://s9ss.github.io/klinsql-releases/) — Ferramenta gratuita para Windows, com editor SQL, navegação por esquemas e planos EXPLAIN para PostgreSQL, MySQL e SQLite.
 - [TablePlus](https://tableplus.com/) — Cliente nativo, rápido e bonito, com versão gratuita limitada.
 - [DataGrip](https://www.jetbrains.com/datagrip/) — IDE profissional da JetBrains para PostgreSQL e outros bancos; gratuita para estudantes. Pago para uso comercial.
 - [Beekeeper Studio](https://www.beekeeperstudio.io/) — Editor SQL moderno e open source, multiplataforma.
